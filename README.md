@@ -2,9 +2,7 @@
 Files for Wireshark intro lecture
 
 ## Capture file
-[Simple IPv6 packet capture file](https://github.com/rohess/ws-training/raw/refs/heads/main/ws-training-sample-ipv6.pcapng "Capture File IPv6") to open and anlyze in Wireshark.
-
-[Simple IPv4 packet capture file](https://github.com/rohess/ws-training/raw/refs/heads/main/ws-training-sample.pcapng "Capture File IPv4") 
+[IPv4 packet capture file including WS5 process info](https://github.com/rohess/ws-training/raw/refs/heads/main/ws-training-2026.pcapng "Capture File IPv4") 
 
 
 ## WireShark install options
