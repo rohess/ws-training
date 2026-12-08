@@ -17,6 +17,6 @@ sudo apt show wireshark
 ```
 *Recommended:* install nightly builds from https://www.wireshark.org/download/automated/
 
-This gives you v.5.0.1rc0 - Lots of useful changes and fixes (Linux users - build from source - the build system is quite nice)
+This gives you v.5.0.1rc0 (Linux users - build from source - the build system is quite nice)
 
 
